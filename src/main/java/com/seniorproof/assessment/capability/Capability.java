@@ -1,0 +1,11 @@
+package com.seniorproof.assessment.capability;
+
+public enum Capability {
+    DEBUGGING_REASONING,
+    CONCURRENCY_UNDERSTANDING,
+    MECHANISM_EXPLANATION,
+    FIX_SELECTION,
+    TRADEOFF_ANALYSIS,
+    ARCHITECTURE_THINKING,
+    DISTRIBUTED_SYSTEM_AWARENESS
+}

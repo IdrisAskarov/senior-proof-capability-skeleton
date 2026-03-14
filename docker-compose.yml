@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: senior-proof-postgres
+    environment:
+      POSTGRES_DB: seniorproof
+      POSTGRES_USER: seniorproof
+      POSTGRES_PASSWORD: seniorproof
+    ports:
+      - "5432:5432"
+    volumes:
+      - seniorproof_pg_data:/var/lib/postgresql/data
+
+volumes:
+  seniorproof_pg_data:
